@@ -126,9 +126,9 @@ modules:
         path: com.modrinth.ModrinthApp.metainfo.xml
 
       - type: file
-        url: https://launcher-files.modrinth.com/versions/0.23.6/linux/Modrinth%20App_0.23.6_amd64.AppImage
+        url: https://launcher-files.modrinth.com/versions/0.24.0/linux/Modrinth%20App_0.24.0_amd64.AppImage
         dest-filename: ModrinthApp.AppImage
-        sha256: 6cd127cac1432dd3ddc626680a5e37bfd10b255f83cc3f47480f42b35195860d
+        sha256: 0a3cdee92929627ab2c2dde0b4c341b08689f4ceda40f2d08e72d969c2d3435b
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -138,9 +138,9 @@ modules:
             "https://launcher-files.modrinth.com/versions/\($version)/linux/Modrinth%20App_\($version)_amd64.AppImage"
 
       - type: file
-        url: https://launcher-files.modrinth.com/versions/0.23.6/linux/Modrinth%20App_0.23.6_aarch64.AppImage
+        url: https://launcher-files.modrinth.com/versions/0.24.0/linux/Modrinth%20App_0.24.0_aarch64.AppImage
         dest-filename: ModrinthApp.AppImage
-        sha256: f3afa8415f88da395d659cd7dfdc769330e631120a8ba6a7d5c9fcc04ebd96bb
+        sha256: 36bd513ff91a2f92fd7d80578d342b997ff581520eaa51514ea601475bd6911c
         only-arches: [aarch64]
         x-checker-data:
           type: json
